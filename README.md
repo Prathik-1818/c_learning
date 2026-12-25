@@ -1,2 +1,2 @@
 # c_learning
-All about C journey
+All about C journey.
