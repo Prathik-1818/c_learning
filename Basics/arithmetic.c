@@ -8,8 +8,8 @@ int main(){
     printf("The values of a and b are:%d and %d\n",a,b);
     sum=a+b;
     diff=a-b;
-    product=a*b;
-    printf(sum=%d\n",sum);
+    product=a * b;
+    printf("sum=%d\n",sum);
     printf("diff=%d\n",diff);
     printf("product=%d\n",product);
 }
